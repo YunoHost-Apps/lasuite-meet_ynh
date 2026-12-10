@@ -7,7 +7,7 @@ name = "La Suite - Meet"
 description.en = "Simple and Secure Video Conferencing"
 description.fr = "Solution simple et sécurisée de visioconférence"
 
-version = "1.37.0~ynh1"
+version = "1.40.0~ynh1"
 
 maintainers = ["fflorent", "rouja"]
 
@@ -64,8 +64,8 @@ ram.runtime = "200M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/suitenumerique/meet/archive/refs/tags/v1.37.0.tar.gz"
-    sha256 = "2923b5cc955b56f7c5972f240feb33498dc070c02783dd78b492873a96590265"
+    url = "https://github.com/suitenumerique/meet/archive/refs/tags/v1.40.0.tar.gz"
+    sha256 = "1f0e4ce509ee4e2d6e96f7c7795768de9c182c0267f7c8b5ccc39faf46038d10"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.sources.livekit]
