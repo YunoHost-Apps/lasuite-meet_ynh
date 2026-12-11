@@ -7,7 +7,7 @@ name = "La Suite - Meet"
 description.en = "Simple and Secure Video Conferencing"
 description.fr = "Solution simple et sécurisée de visioconférence"
 
-version = "1.37.0~ynh1"
+version = "1.41.0~ynh1"
 
 maintainers = ["fflorent", "rouja"]
 
@@ -64,17 +64,17 @@ ram.runtime = "200M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/suitenumerique/meet/archive/refs/tags/v1.37.0.tar.gz"
-    sha256 = "2923b5cc955b56f7c5972f240feb33498dc070c02783dd78b492873a96590265"
+    url = "https://github.com/suitenumerique/meet/archive/refs/tags/v1.41.0.tar.gz"
+    sha256 = "b9d612a375fc7c5873fa01b7a767c01292a81dde331dcd2d2c8a0b8fec3e4827"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.sources.livekit]
-    amd64.url = "https://github.com/livekit/livekit/releases/download/v1.13.11/livekit_1.13.11_linux_amd64.tar.gz"
-    amd64.sha256 = "1e9ee90ca301e1842b2887fc77cb122759756a9c8aeb4334ee91de3325ec43fb"
-    arm64.url = "https://github.com/livekit/livekit/releases/download/v1.13.11/livekit_1.13.11_linux_arm64.tar.gz"
-    arm64.sha256 = "2af6ce091d6b3c79d1677f8ff1bbb91a8007f40b2325c059b52d38383c0830b6"
-    armhf.url = "https://github.com/livekit/livekit/releases/download/v1.13.11/livekit_1.13.11_linux_armv7.tar.gz"
-    armhf.sha256 = "5f663a6498c3d81ef2dce55a3a1e7815aacfe78207e469abc0bd9c5b5ca5070b"
+    amd64.url = "https://github.com/livekit/livekit/releases/download/v1.14.0/livekit_1.14.0_linux_amd64.tar.gz"
+    amd64.sha256 = "9e1e8fccab70d0b5c0c9a507e94d0935fa8aead7aeef9bb4140a1127a1af793b"
+    arm64.url = "https://github.com/livekit/livekit/releases/download/v1.14.0/livekit_1.14.0_linux_arm64.tar.gz"
+    arm64.sha256 = "30938fd4ffbee4d9e828e5c411342d7d3c9babe4dc0313b6046400ef7c4908c5"
+    armhf.url = "https://github.com/livekit/livekit/releases/download/v1.14.0/livekit_1.14.0_linux_armv7.tar.gz"
+    armhf.sha256 = "3343dcf9120df51aa82f78023d01e6e31969c2cc328440cf155f3d11a6339065"
     in_subdir=false
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/livekit/livekit"
